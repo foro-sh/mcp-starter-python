@@ -19,7 +19,7 @@ covers the layout.
 - `server.py` is the entrypoint and serves with `foro.run(mcp)`. Keep both.
   `mcp.run()` defaults to stdio, which never opens a port.
 - Read secrets with `foro.secret("NAME")`. Locally they come from `.env`;
-  deployed, from the Secrets tab in the foro.sh dashboard. Never commit one.
+  deployed, from the Environment tab in the foro.sh dashboard. Never commit one.
 - `.foro/` is scratch space, such as API specs fetched to query with `python3 -c`. It is
   gitignored.
 
